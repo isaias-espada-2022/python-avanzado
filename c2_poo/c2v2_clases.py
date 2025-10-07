@@ -10,10 +10,16 @@ class Persona:
 
     def agregar_documento_identidad(self, numero_documento):
         self.documento_identidad = numero_documento
-        print("Documento guardado")
+        print("Documento guardado: {}".format(self.documento_identidad))
+
+    def imprimir(self):
+        print(f"Imprimiendo: {self.nombre} {self.apellido}, {self.edad} años")
+
+    def __print__(self):
+        return f"Sobreescribiendo __print__: {self.nombre} {self.apellido}, {self.edad} años"
 
 
 paco = Persona("Paco", "Botero", 27)
-print(paco.tipo)
-print(paco.nombre)
+print(paco.__print__())
+paco.imprimir()
 paco.agregar_documento_identidad(1234)

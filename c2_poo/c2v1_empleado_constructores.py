@@ -5,9 +5,9 @@ class EmpleadoConstructores:
     edad: int   
 
     def __init__(self, nombre: str = None, apellido: str = None, edad: int = None):
-        self.nombre = nombre if nombre else "Anonimo"
-        self.apellido = apellido if apellido else "Anonimo"
-        self.edad = edad if edad else 0
+        self.nombre = nombre if nombre else None
+        self.apellido = apellido if apellido else None
+        self.edad = edad if edad else None
 
 emp1 = EmpleadoConstructores()
 emp2 = EmpleadoConstructores("Paco")
