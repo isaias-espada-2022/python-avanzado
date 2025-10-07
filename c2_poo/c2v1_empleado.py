@@ -1,8 +1,14 @@
 class Empleado:
 
+    nombre: str
+    apellido: str
+    edad: int
+    horas_trabajadas: int
+
     def __init__(self, nombre, apellido, edad):
         self.nombre = nombre
         self.apellido = apellido
+        self.edad = edad
         self.horas_trabajadas = 0
 
     def trabajar(self, horas):
