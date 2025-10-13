@@ -8,7 +8,7 @@
   "editor.formatOnSave": false,
   "editor.lineNumbers": "on",
   "editor.matchBrackets": "always",
-  "editor.minimap.enabled": false,
+  "editor.minimap.enabled": true,
   "editor.smoothScrolling": true,
   "editor.tabSize": 4,
   "editor.useTabStops": true,
